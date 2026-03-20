@@ -1,0 +1,6 @@
+wlan {{ ssid_name }} {{ wlan_id }} {{ ssid_name }}
+ no shutdown
+exit
+wlan {{ ssid_name }} {{ wlan_id }}
+ security wpa psk set-key ascii {{ password }}
+ no shutdown

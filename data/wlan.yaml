@@ -1,0 +1,4 @@
+ssid_name: Guest_test_auto
+wlan_id: 10
+vlan: 100
+password: 12345678

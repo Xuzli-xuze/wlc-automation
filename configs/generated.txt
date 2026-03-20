@@ -1,0 +1,4 @@
+wlan Guest_test_auto 10 Guest_test_auto
+ vlan 100
+ security wpa psk set-key ascii 12345678
+ no shutdown
